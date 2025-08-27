@@ -1,0 +1,225 @@
+<mat-dialog-content class="dialog-content" style="max-height: 95vh; overflow: auto;">
+  @if (isSellerPage) {
+  <mat-card class="seller-card">
+    <mat-card-title style="text-align: center">
+      Happy to see you here #GharKaSwaad
+    </mat-card-title>
+    <br />
+    <form class="login-form" [formGroup]="registerSellerForm" (ngSubmit)="createSeller()">
+      <div style="display: flex; justify-content: space-between">
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>First Name</mat-label>
+          <input matInput formControlName="firstName" placeholder="Enter your first name" />
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Last Name</mat-label>
+          <input matInput formControlName="lastName" placeholder="Enter your last name" />
+        </mat-form-field>
+      </div>
+
+      <div style="display: flex; justify-content: space-between">
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="email" placeholder="Enter your email" />
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Password</mat-label>
+          <input matInput [type]="hide() ? 'password' : 'text'" formControlName="password"
+            placeholder="Enter your password" />
+          <button mat-icon-button matSuffix (click)="clickEvent($event)" [attr.aria-label]="'Hide password'"
+            [attr.aria-pressed]="hide()" type="button">
+            <mat-icon>{{ hide() ? "visibility_off" : "visibility" }}</mat-icon>
+          </button>
+        </mat-form-field>
+      </div>
+
+      <div style="display: flex; justify-content: space-between">
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Phone</mat-label>
+          <input matInput formControlName="phone" placeholder="Enter your Mobile Number" />
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Business Name</mat-label>
+          <input matInput formControlName="businessName" placeholder="Enter your business name" />
+        </mat-form-field>
+      </div>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Description</mat-label>
+        <textarea matInput formControlName="description" placeholder="Describe your business"></textarea>
+      </mat-form-field>
+
+      <div style="display: flex; justify-content: space-between">
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Experience (in years)</mat-label>
+          <input matInput type="number" formControlName="experience" placeholder="Years of experience" />
+        </mat-form-field>
+
+        <div formGroupName="preferences">
+          <mat-form-field appearance="fill" class="full-width">
+            <mat-label>Preferred Spice Level</mat-label>
+            <mat-select formControlName="spiceLevel">
+              <mat-option value="low">Low</mat-option>
+              <mat-option value="medium">Medium</mat-option>
+              <mat-option value="high">High</mat-option>
+            </mat-select>
+          </mat-form-field>
+        </div>
+      </div>
+
+      <!-- Specialties Checkboxes -->
+      <p>Specialities</p>
+      <div formArrayName="specialities" class="checkbox-group">
+        <mat-checkbox *ngFor="let spec of specialityOptions" [value]="spec"
+          (change)="toggleSpecialty(spec, $event.checked)">
+          {{ spec }}
+        </mat-checkbox>
+      </div>
+
+      <!-- Preferences Section -->
+      <div formGroupName="preferences">
+        <p>Cuisine Types</p>
+        <div formArrayName="cuisineTypes" class="checkbox-group">
+          <mat-checkbox *ngFor="let cuisine of cuisineOptions" [value]="cuisine"
+            (change)="toggleCuisine(cuisine, $event.checked)">
+            {{ cuisine }}
+          </mat-checkbox>
+        </div>
+
+        <p>Dietary Restrictions</p>
+        <div formArrayName="dietaryRestrictions" class="checkbox-group">
+          <mat-checkbox *ngFor="let diet of dietOptions" [value]="diet" (change)="toggleDiet(diet, $event.checked)">
+            {{ diet }}
+          </mat-checkbox>
+        </div>
+      </div>
+
+      <!-- Dynamic Service Areas -->
+      <p>Service Areas</p>
+      <div formArrayName="serviceAreas">
+        @for (area of serviceAreas.controls; track $index) {
+        <div [formGroupName]="$index" class="service-area" style="display: flex; justify-content: space-between">
+          <mat-form-field appearance="fill" style="width: 30%;">
+            <mat-label>Zip Code</mat-label>
+            <input matInput formControlName="zipCode" />
+          </mat-form-field>
+
+          <mat-form-field appearance="fill" style="width: 30%;">
+            <mat-label>Delivery Radius (km)</mat-label>
+            <input matInput type="number" formControlName="deliveryRadius" />
+          </mat-form-field>
+
+          <mat-form-field appearance="fill" style="width: 30%;">
+            <mat-label>Delivery Fee (₹)</mat-label>
+            <input matInput type="number" formControlName="deliveryFee" />
+          </mat-form-field>
+
+          <button mat-icon-button color="warn" (click)="removeServiceArea($index)" type="button">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </div>
+        }
+        <button mat-raised-button color="accent" (click)="addServiceArea()" type="button">
+          + Add More Area
+        </button>
+      </div>
+      <br />
+      <button mat-raised-button style="background-color: #4caf50; color: white" type="submit"
+        [disabled]="!registerSellerForm.valid">
+        Register as Seller
+      </button>
+      <br />
+      <p>
+        Already have an account?
+        <span (click)="isLoginPage = true" (click)="isSellerPage = false" style="color: green; cursor: pointer">Click
+          here
+          to login</span>
+      </p>
+    </form>
+  </mat-card>
+  } @else {
+  <mat-card class="login-card">
+    <mat-card-title style="text-align: center">{{
+      isLoginPage === true ? "Welcome Back" : "Welcome to GharKaSwaad"
+      }}</mat-card-title>
+    <br />
+    @if (isLoginPage) {
+    <form class="login-form" [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email" placeholder="Enter your username/email" />
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput [type]="hide() ? 'password' : 'text'" formControlName="password"
+          placeholder="Enter your password" />
+        <button mat-icon-button matSuffix (click)="clickEvent($event)" [attr.aria-label]="'Hide password'"
+          [attr.aria-pressed]="hide()" type="button">
+          <mat-icon>{{ hide() ? "visibility_off" : "visibility" }}</mat-icon>
+        </button>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit" [disabled]="!loginForm.valid">
+        Login
+      </button>
+      <br />
+      <p>
+        Don't have an account?
+        <span (click)="isLoginPage = false" style="color: green; cursor: pointer">Click here to register</span>
+      </p>
+    </form>
+    } @else {
+    <form class="login-form" [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+      <div style="display: flex; justify-content: space-between">
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>First Name</mat-label>
+          <input matInput formControlName="firstName" placeholder="Enter your first name" />
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="half-width">
+          <mat-label>Last Name</mat-label>
+          <input matInput formControlName="lastName" placeholder="Enter your last name" />
+        </mat-form-field>
+      </div>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Phone</mat-label>
+        <input matInput formControlName="phone" placeholder="Enter your Mobile Number" />
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email" placeholder="Enter your email" />
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput [type]="hide() ? 'password' : 'text'" formControlName="password"
+          placeholder="Enter your password" />
+        <button mat-icon-button matSuffix (click)="clickEvent($event)" [attr.aria-label]="'Hide password'"
+          [attr.aria-pressed]="hide()" type="button">
+          <mat-icon>{{ hide() ? "visibility_off" : "visibility" }}</mat-icon>
+        </button>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" type="submit" [disabled]="!registerForm.valid">
+        Register
+      </button>
+      <br />
+      <button mat-raised-button style="background-color: #4caf50; color: white" (click)="isSellerPage = true">
+        Become a Seller
+      </button>
+      <br />
+      <p>
+        Already have an account?
+        <span (click)="isLoginPage = true" style="color: green; cursor: pointer">Click here to login</span>
+      </p>
+    </form>
+    }
+  </mat-card>
+  }
+</mat-dialog-content>

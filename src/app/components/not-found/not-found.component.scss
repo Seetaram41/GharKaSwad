@@ -1,0 +1,65 @@
+// .nf-card {
+//   max-width: 480px;
+//   margin: 10vh auto;
+//   text-align: center;
+//   padding: 32px;
+// }
+// .nf-icon {
+//   font-size: 64px;
+//   height: 64px;
+//   width: 64px;
+//   margin-bottom: 16px;
+//   color: rgba(0, 0, 0, 0.54);
+// }
+// h1 {
+//   font-size: 72px;
+//   margin: 0 0 8px;
+//   line-height: 1;
+// }
+// p {
+//   margin: 0 0 24px;
+//   color: rgba(0, 0, 0, 0.6);
+// }
+
+.nf-page {
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+}
+
+.login-card {
+  width: 400px;
+  padding: 20px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.half-width {
+  width: 49%;
+  margin-bottom: 15px;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+}

@@ -1,0 +1,416 @@
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-slide active">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Fresh Food Spread" />
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="Home Cooking" />
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1200&q=80" alt="Kitchen Prep" />
+      </div>
+      <div class="carousel-slide">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="Fresh Ingredients" />
+      </div>
+    </div>
+  </div>
+  
+  <div class="hero-content">
+    <h1>Meet<br>Home Chef</h1>
+    <p>Let's cook together</p>
+    <div class="hero-actions">
+      <button mat-raised-button color="primary">Pick Your Meals</button>
+      <button mat-stroked-button>Take Our Quiz</button>
+    </div>
+  </div>
+  
+  <div class="carousel-indicators">
+    <span class="indicator active" (click)="goToSlide(0)"></span>
+    <span class="indicator" (click)="goToSlide(1)"></span>
+    <span class="indicator" (click)="goToSlide(2)"></span>
+    <span class="indicator" (click)="goToSlide(3)"></span>
+    <span class="indicator" (click)="goToSlide(4)"></span>
+  </div>
+</section>
+
+<!-- AWARD SECTION -->
+<section class="award">
+  <div class="award-content">
+    <img src="https://img.icons8.com/color/96/000000/award.png" alt="Newsweek Badge" class="badge" />
+    <div class="award-text">
+      <h2>Newsweek Readers' #1 Pick for Best Meal Delivery</h2>
+      <p>Discover why millions of home cooks chose us as their favorite way to get dinner done</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features">
+  <div class="features-grid">
+    <div class="feature-item">
+      <mat-icon>restaurant_menu</mat-icon>
+      <h3>Meal Kits That Fit Your Needs</h3>
+      <p>From classic meal kits to convenient Oven-Ready and Fast & Fresh options, our meals fit your needs</p>
+    </div>
+    <div class="feature-item">
+      <mat-icon>edit</mat-icon>
+      <h3>Endlessly Customizable</h3>
+      <p>Let your tastebuds be your guide! Use our Customize It tool to make your meals feel truly yours</p>
+    </div>
+    <div class="feature-item">
+      <mat-icon>kitchen</mat-icon>
+      <h3>Fresh, Pre-Portioned Ingredients</h3>
+      <p>Fresh ingredients in pre-portioned amounts making cooking easier than ever before</p>
+    </div>
+  </div>
+  <div class="features-cta">
+    <button mat-raised-button color="primary">Plan Your First Week</button>
+  </div>
+</section>
+
+<!-- MENU SECTION -->
+<section class="menu">
+  <h2>Explore The Menu</h2>
+  <p class="menu-subtitle">Find your new favorite meal with meal kits starting at $7.99 per serving</p>
+  
+  <mat-tab-group class="menu-tabs">
+    <mat-tab label="Greatest Hits">
+      <div class="menu-cards">
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Sirloin Steak" />
+          <mat-card-title>Sirloin Steak and Bacon Demi</mat-card-title>
+          <mat-card-subtitle>with white cheddar potatoes and green beans</mat-card-subtitle>
+        </mat-card>
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Jalapeno Chicken" />
+          <mat-card-title>Jalapeño-Popper Chicken</mat-card-title>
+          <mat-card-subtitle>with corn and zucchini</mat-card-subtitle>
+        </mat-card>
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=400&q=80" alt="Shrimp Penne" />
+          <mat-card-title>Tuscan-Style Shrimp Penne</mat-card-title>
+          <mat-card-subtitle>with mushrooms and tomatoes</mat-card-subtitle>
+        </mat-card>
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Pork Lettuce Wraps" />
+          <mat-card-title>Sweet Chili Pork Lettuce Wraps</mat-card-title>
+          <mat-card-subtitle>with crispy rice noodles</mat-card-subtitle>
+        </mat-card>
+      </div>
+    </mat-tab>
+    <mat-tab label="Easy-Prep Meals">
+      <div class="menu-cards">
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Mustard Pretzel Chicken" />
+          <mat-card-title>Mustard Pretzel Crusted Chicken</mat-card-title>
+          <mat-card-subtitle>with garlic and herb white cheddar mashed potatoes</mat-card-subtitle>
+        </mat-card>
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1464306076886-debca5e8a6b0?auto=format&fit=crop&w=400&q=80" alt="Italian Sausage Penne" />
+          <mat-card-title>Roasted Red Pepper and Italian Sausage Penne</mat-card-title>
+          <mat-card-subtitle>with goat cheese</mat-card-subtitle>
+        </mat-card>
+      </div>
+    </mat-tab>
+    <mat-tab label="Fresh-Start Meals">
+      <div class="menu-cards">
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=400&q=80" alt="BBQ Brisket" />
+          <mat-card-title>BBQ Brisket</mat-card-title>
+          <mat-card-subtitle>with cheesy mashed potatoes and broccoli</mat-card-subtitle>
+        </mat-card>
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Maple Dijon Salmon" />
+          <mat-card-title>Maple Dijon-Glazed Salmon</mat-card-title>
+          <mat-card-subtitle>with broccoli and peppers</mat-card-subtitle>
+        </mat-card>
+      </div>
+    </mat-tab>
+    <mat-tab label="Family-Friendly Meals">
+      <div class="menu-cards">
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Creamy Sun-Dried Tomato Chicken" />
+          <mat-card-title>Creamy Sun-Dried Tomato Chicken</mat-card-title>
+          <mat-card-subtitle>with Parmesan Green Beans</mat-card-subtitle>
+        </mat-card>
+        <mat-card class="menu-card">
+          <img mat-card-image src="https://images.unsplash.com/photo-1464306076886-debca5e8a6b0?auto=format&fit=crop&w=400&q=80" alt="Salmon and Lemon-Chive Crema" />
+          <mat-card-title>Salmon and Lemon-Chive Crema</mat-card-title>
+          <mat-card-subtitle>with crispy broccoli gratin</mat-card-subtitle>
+        </mat-card>
+      </div>
+    </mat-tab>
+  </mat-tab-group>
+  
+  <div class="menu-cta">
+    <button mat-raised-button color="primary">Explore The Main Menu</button>
+  </div>
+</section>
+
+<!-- SATISFACTION SECTION -->
+<section class="satisfaction">
+  <div class="satisfaction-content">
+    <mat-icon>thumb_up</mat-icon>
+    <div class="satisfaction-text">
+      <span><strong>Satisfaction guaranteed:</strong> If you're not 100% satisfied, we don't expect you to pay!</span>
+      <a href="#" class="terms-link">See our terms for details</a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS SECTION -->
+<section class="how-it-works">
+  <h2>How It Works</h2>
+  <div class="steps-container">
+    <div class="step">
+      <div class="step-number">1</div>
+      <div class="step-content">
+        <h3>Build Your Box</h3>
+        <p>Every week, choose from over 35 meals and 18 Extras. Don't need a box this week? Skipping a delivery is easy.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <div class="step-content">
+        <h3>Customize Your Order</h3>
+        <p>Let your tastebuds be your guide! Use our Customize It tool to make your meals feel truly yours.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <div class="step-content">
+        <h3>Delivered To Your Doorstep</h3>
+        <p>Home Chef brings pre-portioned ingredients to your door in an insulated box so everything stays fresh and delicious.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-number">4</div>
+      <div class="step-content">
+        <h3>Cook and Enjoy</h3>
+        <p>Cook delicious meals easily with step-by-step recipes that make home cooking simpler than ever.</p>
+      </div>
+    </div>
+  </div>
+  <div class="how-it-works-cta">
+    <button mat-raised-button color="primary">Build Your First Box</button>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="pricing">
+  <h2>Built For Your Budget</h2>
+  <p class="pricing-subtitle">All your meals with prices as low as:</p>
+  
+  <mat-card class="pricing-card">
+    <mat-list>
+      <mat-list-item>
+        <mat-icon matListIcon>restaurant</mat-icon>
+        <span class="item-name">Dinner</span>
+        <span class="price">$7.99</span>
+      </mat-list-item>
+      <mat-divider></mat-divider>
+      <mat-list-item>
+        <mat-icon matListIcon>cake</mat-icon>
+        <span class="item-name">Dessert</span>
+        <span class="price">$3.98</span>
+      </mat-list-item>
+      <mat-divider></mat-divider>
+      <mat-list-item>
+        <mat-icon matListIcon>lunch_dining</mat-icon>
+        <span class="item-name">Lunch</span>
+        <span class="price">$9.98</span>
+      </mat-list-item>
+      <mat-divider></mat-divider>
+      <mat-list-item>
+        <mat-icon matListIcon>free_breakfast</mat-icon>
+        <span class="item-name">Breakfast</span>
+        <span class="price">$4.98</span>
+      </mat-list-item>
+      <mat-divider></mat-divider>
+      <mat-list-item>
+        <mat-icon matListIcon>fastfood</mat-icon>
+        <span class="item-name">Snacks</span>
+        <span class="price">$4.98</span>
+      </mat-list-item>
+      <mat-divider></mat-divider>
+      <mat-list-item>
+        <mat-icon matListIcon>local_drink</mat-icon>
+        <span class="item-name">Drinks</span>
+        <span class="price">$6.98</span>
+      </mat-list-item>
+    </mat-list>
+    <p class="pricing-note">Priced per serving</p>
+  </mat-card>
+  
+  <div class="pricing-cta">
+    <button mat-raised-button color="primary">Pick Your Meals</button>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials">
+  <h2>Over 320 million meals delivered *</h2>
+  <p class="testimonials-subtitle">With more happy customers than we can count, we're excited to keep cooking with you.</p>
+  
+  <div class="testimonials-grid">
+    <mat-card class="testimonial-card">
+      <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Italian Sausage Cavatappi" />
+      <mat-card-content>
+        <h3>Italian Sausage and Roasted Tomato Cream Cavatappi with Peas</h3>
+        <p>"This was delicious and these meals make cooking healthy options for the family so easy."</p>
+        <span class="reviewer">- Madison J</span>
+      </mat-card-content>
+    </mat-card>
+    
+    <mat-card class="testimonial-card">
+      <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Chicken with Porcini Cream" />
+      <mat-card-content>
+        <h3>Chicken with Porcini Cream Sauce</h3>
+        <p>"I have tried every boxed meal kit. Home Chef is by FAR the best quality products. This is the best chicken I have ever tasted."</p>
+        <span class="reviewer">- Jan K</span>
+      </mat-card-content>
+    </mat-card>
+    
+    <mat-card class="testimonial-card">
+      <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Nashville Hot Chicken Tacos" />
+      <mat-card-content>
+        <h3>Nashville Hot Chicken Tacos with Creamy Slaw</h3>
+        <p>"The slaw... omg, the slaw!"</p>
+        <span class="reviewer">- Christy A</span>
+      </mat-card-content>
+    </mat-card>
+    
+    <mat-card class="testimonial-card">
+      <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Rosemary Crusted Steak" />
+      <mat-card-content>
+        <h3>Rosemary Crusted Steak and Red Wine Demi</h3>
+        <p>"This meal was perfect for our date night in. We paired it with a nice red wine and we felt like we were at a five star restaurant."</p>
+        <span class="reviewer">- Beth P</span>
+      </mat-card-content>
+    </mat-card>
+    
+    <mat-card class="testimonial-card">
+      <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Santa Fe Pork Stew" />
+      <mat-card-content>
+        <h3>Santa Fe Pork and Potato Stew</h3>
+        <p>"This stew was perfect warm, comfort food. The fresh ingredients made it taste way better than pre-packaged products."</p>
+        <span class="reviewer">- Kristy D</span>
+      </mat-card-content>
+    </mat-card>
+    
+    <mat-card class="testimonial-card">
+      <img mat-card-image src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Fig and Blue Cheese Chicken" />
+      <mat-card-content>
+        <h3>Fig and Blue Cheese Chicken with Potatoes and Brussels Sprouts</h3>
+        <p>"So quick and easy. I've never had Brussels sprouts like this. I like learning new ways of cooking."</p>
+        <span class="reviewer">- Pat S</span>
+      </mat-card-content>
+    </mat-card>
+  </div>
+  
+  <div class="press-logos">
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Epicurious" />
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Kitchn" />
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Self" />
+    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Glamour" />
+  </div>
+  
+  <p class="testimonials-note">*Home Chef internal report</p>
+  
+  <div class="testimonials-cta">
+    <button mat-raised-button color="primary">Get Started</button>
+  </div>
+</section>
+
+<!-- SOCIAL SECTION -->
+<section class="social">
+  <h2>See What's Cooking</h2>
+  <p class="social-subtitle">Share your favorite mealtime moment with us. #realhomechef</p>
+  
+  <div class="social-grid">
+          <mat-card class="social-card">
+        <img mat-card-image src="https://randomuser.me/api/portraits/women/44.jpg" alt="mdedgerton" />
+        <mat-card-content>
+          <span class="username">&#64;mdedgerton</span>
+        </mat-card-content>
+      </mat-card>
+      
+      <mat-card class="social-card">
+        <img mat-card-image src="https://randomuser.me/api/portraits/men/32.jpg" alt="wileywoodle" />
+        <mat-card-content>
+          <span class="username">&#64;wileywoodle</span>
+        </mat-card-content>
+      </mat-card>
+      
+      <mat-card class="social-card">
+        <img mat-card-image src="https://randomuser.me/api/portraits/women/65.jpg" alt="pucandoscar" />
+        <mat-card-content>
+          <span class="username">&#64;pucandoscar</span>
+        </mat-card-content>
+      </mat-card>
+      
+      <mat-card class="social-card">
+        <img mat-card-image src="https://randomuser.me/api/portraits/men/75.jpg" alt="crazyplantladycat" />
+        <mat-card-content>
+          <span class="username">&#64;crazyplantladycat</span>
+        </mat-card-content>
+      </mat-card>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq">
+  <h2>Frequently Asked Questions</h2>
+  
+  <mat-accordion class="faq-accordion">
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>How does Home Chef's meal kit delivery service work?</mat-panel-title>
+      </mat-expansion-panel-header>
+      <p>We use your Taste Profile to recommend meals we think you'll enjoy from our full menu of 20+ recipes each week. You can edit or change those meals at any point before our menu closes at 12pm CT each Friday. You can take a look at our menu here.</p>
+      <p>From there, our team gets moving to source fresh, quality ingredients, and deliver your menu selections right to your door. Our curated, quality meals are packaged fresh & precisely portioned for each recipe.</p>
+      <p>Your meal kit delivery will come with step-by-step recipe cards that help you follow along and enjoy the experience of cooking nutritious and tasty meals with ease, all week long.</p>
+    </mat-expansion-panel>
+    
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>Which types of meal kit delivery plans does Home Chef offer?</mat-panel-title>
+      </mat-expansion-panel-header>
+      <p>We currently offer two unique plans, <strong>the Home Chef Plan</strong> and <strong>the Family Plan</strong>.</p>
+      <p>The <strong>Home Chef Plan</strong> includes traditional meal kits you create from start to finish. They include all pre-portioned ingredients and recipe instructions.</p>
+      <p>Our <strong>Family Plan</strong> offers easy-to-make, cost-effective meals with family-friendly flavors. It has some of the same types of meals as our standard menu, like Oven-Ready and Fast & Fresh with some new offerings like Taco Kits. All meals on Family Plan and menu are Family Meals and sold in increments of 4 servings.</p>
+    </mat-expansion-panel>
+    
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>When will your Home Chef meal kits be delivered?</mat-panel-title>
+      </mat-expansion-panel-header>
+      <p>Home Chef sends weekly deliveries Sunday through Friday. You can select the day of week that's most convenient for you to receive your meal kit delivery. Delivery day options will vary according to where you live.</p>
+      <p>The time of delivery may vary depending on your shipper and your region, we are unable to request a specific meal prep delivery window on your behalf.</p>
+    </mat-expansion-panel>
+    
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>Does Home Chef provide nutrition and calorie information for its meal prep services?</mat-panel-title>
+      </mat-expansion-panel-header>
+      <p>Nutritional information is available for each meal on the recipe page on the website or mobile app.</p>
+    </mat-expansion-panel>
+    
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>Can I skip a week of Home Chef delivery?</mat-panel-title>
+      </mat-expansion-panel-header>
+      <p>Skipping a week's menu is easy with our flexible meal subscription service. When you're logged into your account, navigate to Your Upcoming Orders, scroll to the week you'd like to remove from your schedule and click "Skip Week" on the right. You can also skip an order by clicking "Edit Order," scrolling to the bottom of the menu and clicking "Skip this delivery." Each time you skip a home meal delivery, you'll receive a confirmation email containing the date and any orders you've skipped will be marked as such on your calendar.</p>
+    </mat-expansion-panel>
+    
+    <mat-expansion-panel>
+      <mat-expansion-panel-header>
+        <mat-panel-title>How much does Home Chef home meal delivery cost?</mat-panel-title>
+      </mat-expansion-panel-header>
+      <p>Standard meals average at $9.99 per serving depending on the current available menu and options. However, your per serving cost will vary depending on the size of your order. Meal types vary in price. Our minimum weekly order value, including shipping cost, is $50.95 for Home Chef Plan and $82.91 for Family Plan.</p>
+    </mat-expansion-panel>
+  </mat-accordion>
+</section>
+
